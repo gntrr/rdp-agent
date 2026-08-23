@@ -12,9 +12,13 @@
   "app": {
     "windows": [
       {
-        "title": "rdp-agent",
-        "width": 800,
-        "height": 600
+        "label": "main",
+        "title": "Kasir RDP Agent",
+        "width": 840,
+        "height": 620,
+        "minWidth": 720,
+        "minHeight": 540,
+        "resizable": true
       }
     ],
     "security": {
